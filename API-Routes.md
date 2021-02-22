@@ -1,6 +1,1 @@
-[Home]
-
 Routes
-
-
-[Home]: ./Home
