@@ -1,5 +1,3 @@
-[Home]
-
 **MVP Feature List**
 
 - Dashboard + Portfolio
