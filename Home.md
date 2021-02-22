@@ -3,7 +3,10 @@ Welcome to the MerryMen wiki!
 MerryMen is clone of Robinhood.
 
 [API Routes]
-
+[Database Schema]
+[Frontend Routes]
+[MVP Feature List]
+[User Stories]
 
 [API Routes]: ./API-Routes
 [Database Schema]: ./Database-Schema
