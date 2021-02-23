@@ -1,3 +1,3 @@
 Database Schema
 
-![image][./images/MerryMen.png]
+![image](./images/MerryMen.png)
